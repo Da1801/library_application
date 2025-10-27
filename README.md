@@ -27,7 +27,7 @@ This project is a Java-based backend application for managing a digital library 
 
 1. Clone the repository:
 ```bash
-   git clone <repository-url>
+   git clone https://github.com/Da1801/library_application.git
    cd library-backend
 ```
 
